@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="The Three Domains of HomoDynamics: Energy, Space, and Time - A systems view of human potential."/>
+    <meta name="keywords" content="HomoDynamics, three domains, energy, space, time, vitality management, dynamic balancing, compounding growth"/>
+    <title>HomoDynamics - The Three Domains</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #FDFBF8;
+            color: #1a1a1a;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 600;
+        }
+        .washi-paper {
+            background-color: rgba(253, 251, 248, 0.9);
+        }
+        .charcoal-text {
+            color: #333;
+        }
+        .brush-stroke {
+            position: relative;
+            display: inline-block;
+        }
+        .brush-stroke::before {
+            content: '';
+            position: absolute;
+            left: -15px;
+            right: -15px;
+            bottom: -2px;
+            height: 12px;
+            background-color: rgba(193, 14, 38, 0.1);
+            z-index: -1;
+            filter: blur(3px);
+            transform: skewX(-20deg);
+        }
+        .enso-circle {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: draw-enso 3s ease-out forwards;
+        }
+        @keyframes draw-enso {
+            to {
+                stroke-dashoffset: 0;
+            }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="washi-paper max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="flex justify-between items-center py-6 border-b border-gray-200/50">
+            <div class="flex items-center space-x-2">
+                <span class="material-symbols-outlined text-4xl text-stone-800">psychology</span>
+                <span class="text-2xl font-semibold charcoal-text">HomoDynamics</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-lg">
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="about.html">About</a>
+                <a class="text-red-800 font-semibold hover:text-red-900 transition-colors" href="#">The Model</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="neuroscience.html">Neuroscience</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="far-framework.html">FAR Framework</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="foundations.html">Foundations</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="tools.html">Tools</a>
+            </nav>
+            <a class="hidden md:inline-block border border-stone-400 text-stone-700 px-4 py-2 rounded-full hover:bg-stone-100/50 transition-colors text-lg" href="index.html#contact">Contact</a>
+        </header>
+
+        <section class="py-20 md:py-28 fade-in">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold charcoal-text mb-6"><span class="brush-stroke">The Three Domains</span></h1>
+                <p class="text-xl md:text-2xl text-stone-600 leading-relaxed">
+                    HomoDynamics organizes human experience into three interconnected domains: Energy, Space, and Time. Understanding and influencing these domains is the key to conscious self-regulation and intentional creation.
+                </p>
+            </div>
+        </section>
+
+        <section class="mb-24">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center px-4">
+                <a class="group p-6 border-2 border-transparent hover:border-red-900/30 rounded-lg transition-all duration-300 transform hover:-translate-y-1" href="#energy">
+                    <span class="material-symbols-outlined text-5xl text-red-900/70 mb-4">local_fire_department</span>
+                    <h3 class="text-3xl font-semibold charcoal-text mb-3">Energy</h3>
+                    <p class="text-stone-600">The metabolic and molecular fuel of life.</p>
+                </a>
+                <a class="group p-6 border-2 border-transparent hover:border-red-900/30 rounded-lg transition-all duration-300 transform hover:-translate-y-1" href="#space">
+                    <span class="material-symbols-outlined text-5xl text-red-900/70 mb-4">balance</span>
+                    <h3 class="text-3xl font-semibold charcoal-text mb-3">Space</h3>
+                    <p class="text-stone-600">The neural and structural landscape of our being.</p>
+                </a>
+                <a class="group p-6 border-2 border-transparent hover:border-red-900/30 rounded-lg transition-all duration-300 transform hover:-translate-y-1" href="#time">
+                    <span class="material-symbols-outlined text-5xl text-red-900/70 mb-4">timeline</span>
+                    <h3 class="text-3xl font-semibold charcoal-text mb-3">Time</h3>
+                    <p class="text-stone-600">The subjective and perceptive flow of experience.</p>
+                </a>
+            </div>
+        </section>
+
+        <div class="space-y-28">
+            <section class="scroll-mt-20" id="energy">
+                <div class="grid md:grid-cols-5 gap-12 items-center">
+                    <div class="md:col-span-2 flex justify-center items-center">
+                        <svg class="w-64 h-64 text-stone-300" viewBox="0 0 200 200">
+                            <path d="M 100, 100 m -75, 0 a 75,75 0 1,0 150,0 a 75,75 0 1,0 -150,0" fill="#fdfbf8" stroke="#333" stroke-width="1"></path>
+                            <path d="M124.8,55.12C118.1,48.42,109.5,45,100,45s-18.1,3.42-24.8,10.12c-6.7,6.7-10.12,15.3-10.12,24.8s3.42,18.1,10.12,24.8 c6.7,6.7,15.3,10.12,24.8,10.12s18.1-3.42,24.8-10.12c6.7,6.7,10.12-15.3,10.12-24.8S131.5,61.82,124.8,55.12z" fill="#c10e26" fill-opacity="0.1" stroke="#c10e26" stroke-width="1.5"></path>
+                            <path d="M100 80 L100 120 M80 100 L120 100" stroke="#c10e26" stroke-linecap="round" stroke-width="1.5"></path>
+                            <text fill="#333" font-family="Noto Serif JP" font-size="14" text-anchor="middle" x="100" y="145">活力</text>
+                            <text fill="#333" font-family="Cormorant Garamond" font-size="14" text-anchor="middle" x="100" y="165">Vitality</text>
+                        </svg>
+                    </div>
+                    <div class="md:col-span-3">
+                        <h2 class="text-4xl font-bold charcoal-text mb-4">The Domain of <span class="text-red-900/90">Energy</span></h2>
+                        <h4 class="text-xl text-stone-600 italic mb-6">"Ki" - The fundamental life force.</h4>
+                        <div class="space-y-4 text-lg text-stone-700 leading-relaxed">
+                            <p>This domain governs the physiological processes that provide the raw material for existence. It is the body's economy of resources, influencing mood, focus, and resilience. Mastery in this domain involves optimizing our biological engine.</p>
+                            <ul class="space-y-3 list-inside mt-4">
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">local_fire_department</span><strong>Metabolic Underpinnings:</strong> Glucose metabolism, mitochondrial function, and hormonal balance (e.g., cortisol, insulin). A dysregulated energy economy leads to fatigue, brain fog, and inflammation.</li>
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">science</span><strong>Molecular Basis:</strong> The world of neurotransmitters (serotonin, dopamine) and ATP production. Diet, sleep, and exercise are the primary levers for influencing this molecular machinery.</li>
+                            </ul>
+
+                            <div class="bg-stone-50/50 p-6 rounded-lg mt-6">
+                                <h3 class="text-2xl font-semibold charcoal-text mb-4">Vitality Management (Energy)</h3>
+                                <p class="text-stone-600 leading-relaxed mb-4">At the foundation of our being is energy. Vitality Management is the art of managing this foundational "Energy Stock"—the reservoir of metabolic and motivational fuel, like ATP and dopamine pools, that powers every thought and action. In line with the laws of thermodynamics, our energy has a natural tendency toward entropy; without conscious stewardship, it scatters. Burnout is a systemic failure of energy management.</p>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">The key choke points are:</h4>
+                                <ul class="list-disc list-inside text-stone-600 mb-4">
+                                    <li>Scattered attention</li>
+                                    <li>Porous boundaries</li>
+                                    <li>Internal friction</li>
+                                </ul>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">Three Key Skills:</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Directed Attention</h5>
+                                        <p class="text-sm text-stone-600">Channeling energy flow with precision, minimizing multitasking efficiency loss.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Conserving Energy</h5>
+                                        <p class="text-sm text-stone-600">Sealing leaks by setting firm boundaries, protecting vital stock.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Effortless Action</h5>
+                                        <p class="text-sm text-stone-600">Reducing friction to achieve deep absorption states.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="scroll-mt-20" id="space">
+                <div class="grid md:grid-cols-5 gap-12 items-center">
+                    <div class="md:col-span-3">
+                        <h2 class="text-4xl font-bold charcoal-text mb-4">The Domain of <span class="text-red-900/90">Space</span></h2>
+                        <h4 class="text-xl text-stone-600 italic mb-6">"Ma" - The interval or void full of potential.</h4>
+                        <div class="space-y-4 text-lg text-stone-700 leading-relaxed">
+                            <p>Space refers to the internal landscape of our nervous system—the structural and functional connections that form our habits, beliefs, and perceptions. It is the architecture of our being. Influencing this domain is the art of neuroplasticity.</p>
+                            <ul class="space-y-3 list-inside mt-4">
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">hub</span><strong>Neural Underpinnings:</strong> The default mode network (DMN), salience network, and central executive network. Meditation and mindfulness practices directly modulate these networks, creating "space" between stimulus and response.</li>
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">grain</span><strong>Structural Basis:</strong> Myelination of neural pathways and dendritic growth. Consistent practice of a new skill or thought pattern physically alters the brain's structure, making that pathway more efficient and automatic.</li>
+                            </ul>
+
+                            <div class="bg-stone-50/50 p-6 rounded-lg mt-6">
+                                <h3 class="text-2xl font-semibold charcoal-text mb-4">Dynamic Balancing (Space)</h3>
+                                <p class="text-stone-600 leading-relaxed mb-4">If energy is our fuel, our immediate context—or "Space"—is the terrain we navigate. Dynamic Balancing is the real-time skill of steering through this terrain. Our brain is a predictive engine, a "balancing feedback loop" constantly sensing, forecasting, and adjusting to maintain equilibrium.</p>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">Primary choke points:</h4>
+                                <ul class="list-disc list-inside text-stone-600 mb-4">
+                                    <li>Missing important signals</li>
+                                    <li>Failing to anticipate risks</li>
+                                    <li>Responding with rigidity</li>
+                                </ul>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">Three Interconnected Skills:</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Sensing Signals</h5>
+                                        <p class="text-sm text-stone-600">Detecting subtle cues, linked to the insula for interoception.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Forecasting Outcomes</h5>
+                                        <p class="text-sm text-stone-600">Predicting paths and risks, function of the prefrontal cortex.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Fluid Adjustment</h5>
+                                        <p class="text-sm text-stone-600">Pivoting when conditions change, expression of synaptic plasticity.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-2 flex justify-center items-center">
+                        <svg class="w-64 h-64 text-stone-300" viewBox="0 0 200 200">
+                            <path d="M25,175 L175,175 L175,25" fill="none" stroke="#333" stroke-dasharray="2,2" stroke-width="1"></path>
+                            <path d="M25,25 L25,175" fill="none" stroke="#333" stroke-dasharray="2,2" stroke-width="1"></path>
+                            <path d="M 100 100 L 60 60 M 140 60 L 100 100 L 140 140" fill="none" stroke="#c10e26" stroke-linecap="round" stroke-width="1.5"></path>
+                            <circle cx="100" cy="100" fill="#fdfbf8" r="8" stroke="#c10e26" stroke-width="1.5"></circle>
+                            <circle cx="60" cy="60" fill="#fdfbf8" r="6" stroke="#c10e26" stroke-opacity="0.6" stroke-width="1.5"></circle>
+                            <circle cx="140" cy="60" fill="#fdfbf8" r="6" stroke="#c10e26" stroke-opacity="0.6" stroke-width="1.5"></circle>
+                            <circle cx="140" cy="140" fill="#fdfbf8" r="6" stroke="#c10e26" stroke-opacity="0.6" stroke-width="1.5"></circle>
+                            <text fill="#333" font-family="Noto Serif JP" font-size="14" text-anchor="middle" x="100" y="35">構造</text>
+                            <text fill="#333" font-family="Cormorant Garamond" font-size="14" text-anchor="middle" x="100" y="15">Structure</text>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="scroll-mt-20" id="time">
+                <div class="grid md:grid-cols-5 gap-12 items-center">
+                    <div class="md:col-span-2 flex justify-center items-center">
+                        <svg class="w-64 h-64 text-stone-300" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" fill="none" r="80" stroke="#333" stroke-dasharray="2,2" stroke-width="1"></circle>
+                            <path d="M100 60 V 100 L 140 120" stroke="#333" stroke-width="1"></path>
+                            <path d="M100,20 A 80 80 0 0 1 156.5 52.5" fill="none" stroke="#c10e26" stroke-linecap="round" stroke-width="2"></path>
+                            <text fill="#333" font-family="Noto Serif JP" font-size="14" text-anchor="middle" x="100" y="145">流れ</text>
+                            <text fill="#333" font-family="Cormorant Garamond" font-size="14" text-anchor="middle" x="100" y="165">Flow</text>
+                        </svg>
+                    </div>
+                    <div class="md:col-span-3">
+                        <h2 class="text-4xl font-bold charcoal-text mb-4">The Domain of <span class="text-red-900/90">Time</span></h2>
+                        <h4 class="text-xl text-stone-600 italic mb-6">"Mushin" - The mind without mind, flowing without attachment.</h4>
+                        <div class="space-y-4 text-lg text-stone-700 leading-relaxed">
+                            <p>Time is not merely the clock on the wall, but our subjective perception of its passage. This domain concerns our relationship with past, present, and future. It's about moving from a state of being driven by past conditioning or future anxiety to a state of present-moment flow.</p>
+                            <ul class="space-y-3 list-inside mt-4">
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">schedule</span><strong>Perceptive Underpinnings:</strong> Brainwave states (beta, alpha, theta) dictate our experience of time. High-beta anxiety speeds up our internal clock, while alpha-theta states create timelessness.</li>
+                                <li class="flex items-start"><span class="material-symbols-outlined text-red-900/80 mr-3 mt-1">psychology_alt</span><strong>Cognitive Basis:</strong> The interplay between memory (past) and prediction (future). Practices like intentional presence free us from reactive loops.</li>
+                            </ul>
+
+                            <div class="bg-stone-50/50 p-6 rounded-lg mt-6">
+                                <h3 class="text-2xl font-semibold charcoal-text mb-4">Compounding Growth (Time)</h3>
+                                <p class="text-stone-600 leading-relaxed mb-4">Thriving is not a static state; it is a trajectory. Compounding Growth is the intentional shaping of our development over "Time." It operates as a "reinforcing feedback loop," where small, consistent actions amplify to create virtuous cycles of growth.</p>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">Key choke points:</h4>
+                                <ul class="list-disc list-inside text-stone-600 mb-4">
+                                    <li>Repeating mistakes</li>
+                                    <li>Holding unresolved tensions</li>
+                                    <li>Drifting without purpose</li>
+                                </ul>
+
+                                <h4 class="text-lg font-semibold charcoal-text mb-2">Three Potent Skills:</h4>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-4">
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Learning from Experience</h5>
+                                        <p class="text-sm text-stone-600">Capturing wisdom, dependent on the hippocampus for memory consolidation.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Integrating Setbacks</h5>
+                                        <p class="text-sm text-stone-600">Resolving tensions, mediated by the amygdala for emotional reappraisal.</p>
+                                    </div>
+                                    <div class="bg-white p-4 rounded border border-stone-200">
+                                        <h5 class="font-semibold charcoal-text">Aligning with Purpose</h5>
+                                        <p class="text-sm text-stone-600">Steering toward meaning, influenced by dopamine pathways.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="py-24 mt-20">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">Synthesis: The Flow State</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    When Energy is abundant, Space is coherent, and Time is anchored in the present, we enter the ultimate state of human performance and well-being: Flow. This is the synthesis of the three domains, where being and doing become one.
+                </p>
+
+                <div class="bg-stone-50/50 p-8 rounded-lg mb-8">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-4">A Systems View of You</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">HomoDynamics invites you to see yourself not as a collection of separate parts, but as an integrated, self-regulating, and self-evolving cybernetic engine. To understand this engine, we can use a powerful metaphor: the perfectly balanced bento box and the effortlessly powerful Shinkansen, or bullet train.</p>
+
+                    <p class="text-stone-600 leading-relaxed mb-6">The framework is composed of nine core skills, arranged like the nine compartments of a bento box, each providing a different kind of nourishment. And just as the Shinkansen's design principles allow it to achieve incredible speed with serene grace, these nine skills allow us to navigate life with power and poise.</p>
+
+                    <p class="text-stone-600 leading-relaxed">This is a cyclical system. Vitality Management (Energy) is the engine that fuels our journey. This power enables Dynamic Balancing (Space), the real-time navigation that keeps us stable on the tracks. The insights and stability from this journey are then reinvested into Compounding Growth (Time), which not only moves us forward but also replenishes and expands our initial vitality, making the entire engine stronger and more efficient over time.</p>
+                </div>
+            </div>
+
+            <!-- Cyclical Diagram -->
+            <div class="flex justify-center">
+                <svg class="w-full max-w-lg enso-circle" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="200" cy="200" r="150" stroke="#c10e26" stroke-width="2" fill="none"/>
+                    <text x="200" y="100" text-anchor="middle" class="text-stone-700" font-family="Noto Serif JP">Vitality Management</text>
+                    <text x="200" y="115" text-anchor="middle" class="text-stone-600 text-sm" font-family="Cormorant Garamond">(Energy)</text>
+                    <path d="M200 125 Q250 175 200 225" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                    <text x="200" y="250" text-anchor="middle" class="text-stone-700" font-family="Noto Serif JP">Dynamic Balancing</text>
+                    <text x="200" y="265" text-anchor="middle" class="text-stone-600 text-sm" font-family="Cormorant Garamond">(Space)</text>
+                    <path d="M200 225 Q150 275 200 325" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                    <text x="200" y="350" text-anchor="middle" class="text-stone-700" font-family="Noto Serif JP">Compounding Growth</text>
+                    <text x="200" y="365" text-anchor="middle" class="text-stone-600 text-sm" font-family="Cormorant Garamond">(Time)</text>
+                    <path d="M200 325 Q250 275 200 125" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+                    <defs>
+                        <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M0 0 L10 5 L0 10 z" fill="#333"/>
+                        </marker>
+                    </defs>
+                </svg>
+            </div>
+
+            <div class="text-center mt-8">
+                <a class="inline-block bg-stone-800 text-white px-6 py-3 rounded-full hover:bg-stone-900 transition-colors" href="foundations.html">Explore the Science Roots</a>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-stone-50/30 mt-24 border-t border-stone-200/50">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-stone-600">© 2025 HomoDynamics. A synthesis of ancient wisdom and modern science.</p>
+            <p class="text-sm text-stone-500 mt-2">Crafted with intention.</p>
+        </div>
+    </footer>
+</body>
+</html>

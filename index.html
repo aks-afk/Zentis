@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="HomoDynamics - A framework for understanding human potential, integrating neuroscience, Zen philosophy, and quantum principles."/>
+    <meta name="keywords" content="HomoDynamics, neuroscience, Zen, quantum physics, personal development, human potential"/>
+    <title>HomoDynamics - A Framework for Human Potential</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #FDFBF8;
+            color: #1a1a1a;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 600;
+        }
+        .washi-paper {
+            background-color: rgba(253, 251, 248, 0.9);
+        }
+        .charcoal-text {
+            color: #333;
+        }
+        .brush-stroke {
+            position: relative;
+            display: inline-block;
+        }
+        .brush-stroke::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            right: -10px;
+            bottom: -5px;
+            height: 10px;
+            background-color: rgba(193, 14, 38, 0.1);
+            z-index: -1;
+            filter: blur(2px);
+            transform: skewX(-15deg);
+        }
+        .enso-circle {
+            stroke-dasharray: 1000;
+            stroke-dashoffset: 1000;
+            animation: draw-enso 3s ease-out forwards;
+        }
+        @keyframes draw-enso {
+            to {
+                stroke-dashoffset: 0;
+            }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="washi-paper max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="flex justify-between items-center py-6 border-b border-gray-200/50">
+            <div class="flex items-center space-x-2">
+                <span class="material-symbols-outlined text-4xl text-stone-800">psychology</span>
+                <span class="text-2xl font-semibold charcoal-text">HomoDynamics</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-lg">
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="about.html">About</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="three-domains.html">The Model</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="neuroscience.html">Neuroscience</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="far-framework.html">FAR Framework</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="foundations.html">Foundations</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="tools.html">Tools</a>
+            </nav>
+            <a class="hidden md:inline-block border border-stone-400 text-stone-700 px-4 py-2 rounded-full hover:bg-stone-100/50 transition-colors text-lg" href="#contact">Contact</a>
+        </header>
+
+        <section class="text-center py-20 md:py-32 fade-in">
+            <h1 class="text-5xl md:text-7xl font-bold charcoal-text mb-4"><span class="brush-stroke">HomoDynamics</span></h1>
+            <p class="text-xl md:text-2xl text-stone-600 max-w-3xl mx-auto mb-8">A framework for understanding human potential, integrating neuroscience, Zen philosophy, and quantum principles.</p>
+            <p class="text-lg text-stone-500 max-w-2xl mx-auto italic mb-12">"The stillness in stillness is not the real stillness; only when there is stillness in movement does the universal rhythm manifest." — Bruce Lee</p>
+            <a class="bg-stone-800 text-white px-8 py-3 rounded-full text-lg hover:bg-stone-900 transition-transform hover:scale-105" href="three-domains.html">Explore the Model</a>
+        </section>
+
+        <section class="py-24" id="about">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">About HomoDynamics</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    HomoDynamics is a synthesis of three powerful domains: the intricate neural wiring of our brains (Neuroscience), the profound wisdom of mindfulness and presence (Zen), and the fundamental nature of reality as a field of probabilities (Quantum Physics). It offers a model for navigating life with greater intention, resilience, and creative flow.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined text-6xl text-red-900/70 mb-4">neurology</span>
+                        <h3 class="text-2xl font-semibold charcoal-text mb-2">Neuroscience</h3>
+                        <p class="text-stone-600">Harnessing brain plasticity to rewire patterns.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined text-6xl text-red-900/70 mb-4">self_improvement</span>
+                        <h3 class="text-2xl font-semibold charcoal-text mb-2">Zen</h3>
+                        <p class="text-stone-600">Cultivating present-moment awareness and non-judgment.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span class="material-symbols-outlined text-6xl text-red-900/70 mb-4">bubble_chart</span>
+                        <h3 class="text-2xl font-semibold charcoal-text mb-2">Quantum Physics</h3>
+                        <p class="text-stone-600">Viewing potential as a wave of possibilities.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-stone-50/30">
+            <div class="max-w-4xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6 text-center">The Unseen Currents of Modern Life</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    There's a quiet ache that shadows so much of modern life. It's the persistent weariness that haunted Samson, a brilliant tech founder, after the sudden loss of a friend left him feeling adrift and on the verge of burnout. This feeling isn't a personal failing; it's a systemic challenge. We are navigating a 21st-century world with an ancient internal operating system, leading to fundamental misalignments that leave us drained, trapped, and out of sync with our own lives.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="text-center p-6 border border-stone-200/50 rounded-lg">
+                        <span class="text-4xl mb-4 block">🌪️</span>
+                        <h3 class="text-xl font-semibold charcoal-text mb-2">Scattered Energy</h3>
+                        <p class="text-stone-600">Your focus fragmented by relentless digital demands and competing priorities.</p>
+                    </div>
+                    <div class="text-center p-6 border border-stone-200/50 rounded-lg">
+                        <span class="text-4xl mb-4 block">🧱</span>
+                        <h3 class="text-xl font-semibold charcoal-text mb-2">Constricted Space</h3>
+                        <p class="text-stone-600">Overwhelmed and trapped by circumstances, lacking mental and emotional room.</p>
+                    </div>
+                    <div class="text-center p-6 border border-stone-200/50 rounded-lg">
+                        <span class="text-4xl mb-4 block">⏳</span>
+                        <h3 class="text-xl font-semibold charcoal-text mb-2">Fractured Time</h3>
+                        <p class="text-stone-600">Life moving too fast yet feeling stuck, unable to connect actions to meaningful purpose.</p>
+                    </div>
+                </div>
+
+                <p class="text-stone-600 leading-relaxed mb-6">
+                    You feel perpetually drained, your inner fuel leaking away into distraction and friction, leaving you running on fumes. You feel overwhelmed and trapped by circumstances, lacking the mental and emotional room to think clearly, breathe deeply, or act with intention. Your world feels small, reactive, and devoid of possibility. Life seems to move too fast, yet you feel stuck. Samson realized he was running faster on a treadmill but going nowhere, unable to connect his daily actions to a meaningful long-term story.
+                </p>
+
+                <p class="text-stone-600 leading-relaxed">
+                    HomoDynamics is a framework designed to address these very misalignments, offering a new perspective to restore your balance and reclaim your agency.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">The Solution: Introducing HomoDynamics</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    HomoDynamics offers a new perspective on human thriving, viewing stability not as a product of rigid control, but as an emergent property of dynamic change. It teaches us to see our lives less like a machine to be perfected and more like a living garden to be tended—a system that grows stronger and more resilient when we learn to work with its natural currents, not against them.
+                </p>
+
+                <div class="bg-stone-50/50 p-8 rounded-lg mb-8">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-4">Three Foundational Levers</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-4xl text-red-900/70 mb-2">local_fire_department</span>
+                            <h4 class="text-lg font-semibold charcoal-text">Vitality Management</h4>
+                            <p class="text-stone-600 text-sm">Mastering the stock and flow of inner fuel</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-4xl text-red-900/70 mb-2">balance</span>
+                            <h4 class="text-lg font-semibold charcoal-text">Dynamic Balancing</h4>
+                            <p class="text-stone-600 text-sm">Navigating immediate context with awareness</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="material-symbols-outlined text-4xl text-red-900/70 mb-2">timeline</span>
+                            <h4 class="text-lg font-semibold charcoal-text">Compounding Growth</h4>
+                            <p class="text-stone-600 text-sm">Shaping long-term evolution with purpose</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-stone-600 leading-relaxed">
+                    These principles are not just abstract ideas; they are practical tools for becoming the architect of a life that flows. Let's explore how they work together.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24" id="practice">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">In Practice: The Art of Becoming</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-12">
+                    The path of HomoDynamics is not theoretical. It is a lived experience, cultivated through daily practices that strengthen the Observer and refine your ability to shape your reality.
+                </p>
+            </div>
+
+            <div class="mt-16 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">State of Entanglement</h3>
+                    <p class="text-stone-600 leading-relaxed">Where we are fused with our thoughts and emotions. Low awareness, high reactivity.</p>
+                </div>
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">State of Observation</h3>
+                    <p class="text-stone-600 leading-relaxed">We begin to separate awareness from internal states. Growing choice in responses.</p>
+                </div>
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">State of Co-Creation</h3>
+                    <p class="text-stone-600 leading-relaxed">Conscious shaping of reality in a dynamic flow state.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a class="text-stone-700 hover:text-stone-900 transition-colors text-lg" href="far-framework.html">Discover the FAR Framework for Practical Application</a>
+            </div>
+        </section>
+
+        <section class="py-24 bg-stone-50/30">
+            <div class="max-w-4xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6 text-center">Navigating Your Life's Four Realms</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8 text-center">
+                    Different Terrains, Different Tools
+                </p>
+
+                <p class="text-stone-600 leading-relaxed mb-8">
+                    A one-size-fits-all approach to self-improvement often fails. This is explained by the Galapagos Principle: a creature perfectly adapted to one environment would be dangerously ill-equipped for another. Similarly, our lives unfold across distinct "realms" or "terrains," each with its own rules. The skills that serve us well in our internal world may fail us in our interpersonal or digital lives. The art of HomoDynamics lies in learning to apply the core levers skillfully and differently in each realm.
+                </p>
+
+                <!-- 2x2 Matrix -->
+                <div class="flex justify-center mb-12">
+                    <svg class="w-full max-w-md" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="50" width="300" height="300" fill="none" stroke="#333" stroke-width="2"/>
+                        <line x1="50" y1="200" x2="350" y2="200" stroke="#333" stroke-width="2"/>
+                        <line x1="200" y1="50" x2="200" y2="350" stroke="#333" stroke-width="2"/>
+                        <text x="125" y="30" text-anchor="middle" class="text-stone-600" font-family="Noto Serif JP">Tangible</text>
+                        <text x="275" y="30" text-anchor="middle" class="text-stone-600" font-family="Noto Serif JP">Abstract</text>
+                        <text x="25" y="125" text-anchor="middle" class="text-stone-600" font-family="Noto Serif JP" transform="rotate(-90 25 125)">Internal</text>
+                        <text x="25" y="275" text-anchor="middle" class="text-stone-600" font-family="Noto Serif JP" transform="rotate(-90 25 275)">External</text>
+                        <text x="125" y="125" text-anchor="middle" class="text-stone-600" font-family="Cormorant Garamond">Physical</text>
+                        <text x="275" y="125" text-anchor="middle" class="text-stone-600" font-family="Cormorant Garamond">Mental</text>
+                        <text x="125" y="275" text-anchor="middle" class="text-stone-600" font-family="Cormorant Garamond">Digital</text>
+                        <text x="275" y="275" text-anchor="middle" class="text-stone-600" font-family="Cormorant Garamond">Interpersonal</text>
+                    </svg>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="border border-stone-200/50 p-6 rounded-lg">
+                        <h4 class="text-xl font-semibold charcoal-text mb-4">Physical Realm</h4>
+                        <p class="text-stone-600 mb-3"><strong>Choke Point:</strong> Chronic Low Energy</p>
+                        <p class="text-stone-600 mb-3"><strong>Prompt:</strong> The Weekly Energy Foundation</p>
+                        <p class="text-stone-600">Builds a stable energy baseline through mindful meal preparation, reducing decision fatigue and ensuring consistent high-quality fuel.</p>
+                    </div>
+
+                    <div class="border border-stone-200/50 p-6 rounded-lg">
+                        <h4 class="text-xl font-semibold charcoal-text mb-4">Mental Realm</h4>
+                        <p class="text-stone-600 mb-3"><strong>Choke Point:</strong> Negative Thought Loops</p>
+                        <p class="text-stone-600 mb-3"><strong>Prompt:</strong> The Perspective Pivot</p>
+                        <p class="text-stone-600">Interrupt negative patterns through physical posture shifts and conscious breathing to create space for adaptive responses.</p>
+                    </div>
+
+                    <div class="border border-stone-200/50 p-6 rounded-lg">
+                        <h4 class="text-xl font-semibold charcoal-text mb-4">Interpersonal Realm</h4>
+                        <p class="text-stone-600 mb-3"><strong>Choke Point:</strong> Recurring Relational Strain</p>
+                        <p class="text-stone-600 mb-3"><strong>Prompt:</strong> The Golden Repair</p>
+                        <p class="text-stone-600">Inspired by Kintsugi, mend conflicts through reflection, finding opportunity in brokenness, and taking gentle acts of repair.</p>
+                    </div>
+
+                    <div class="border border-stone-200/50 p-6 rounded-lg">
+                        <h4 class="text-xl font-semibold charcoal-text mb-4">Digital Realm</h4>
+                        <p class="text-stone-600 mb-3"><strong>Choke Point:</strong> Digital Distraction and Overload</p>
+                        <p class="text-stone-600 mb-3"><strong>Prompt:</strong> Signal Sovereignty</p>
+                        <p class="text-stone-600">Create protected "no-screen zones" to allow attentional recovery and maintain cognitive sovereignty in the digital world.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24" id="tools">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">Tools for the Journey</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-12">Practical applications to integrate HomoDynamics into your daily life.</p>
+            </div>
+
+            <div class="mt-16 max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">The Body Scan Meditation</h3>
+                    <p class="text-stone-600 leading-relaxed">A guided practice to locate unprocessed tension in your body. This simple scan reveals your physical and emotional landscape.</p>
+                </div>
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">The "Three Breaths" Pause</h3>
+                    <p class="text-stone-600 leading-relaxed">A micro-practice for pattern interruption. Before reacting, take three conscious breaths to create space for choice.</p>
+                </div>
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">State Rehearsal Visualization</h3>
+                    <p class="text-stone-600 leading-relaxed">Leveraging the brain's ability to simulate between virtual imagination and reality to pre-program neural pathways for success.</p>
+                </div>
+                <div class="border border-stone-200/50 p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-3">Daily Intention Setting</h3>
+                    <p class="text-stone-600 leading-relaxed">Start your day by "programming" your awareness: "Today, I'll be patient." This sets a conscious anchor for your Observer throughout the day.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-stone-50/30">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">Your Journey of Becoming</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    The path of HomoDynamics: becoming the quiet architect of your own becoming. In the quiet rhythm of our inner world, we hold the power to shape our path. Modern life, with its endless demands and dizzying pace, often leaves us feeling adrift in a sea of complexity. HomoDynamics is a profound map for this journey, offering a systems framework to understand the hidden currents that govern our lives. It is a guide to mastering your inner resources—your energy, your focus, your growth—so you can move from merely coping with chaos to skillfully sculpting a life that doesn't just function, but flows with grace and purpose.
+                </p>
+
+                <div class="bg-stone-100/50 p-8 rounded-lg mb-8">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-4">From Fragile to Flourishing: Your Path of Growth</h3>
+                    <p class="text-stone-600 leading-relaxed mb-6">The ultimate goal of HomoDynamics is not just to become robust or resilient. It is to become antifragile—a state where shocks, stressors, and uncertainty don't just fail to break you, but actually make you stronger.</p>
+
+                    <div class="flex justify-center mb-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-red-100/50 px-4 py-2 rounded-lg text-center">
+                                <div class="text-sm font-semibold text-red-800">Fragile</div>
+                                <div class="text-xs text-stone-600">Disorder & depletion</div>
+                            </div>
+                            <span class="text-stone-600">→</span>
+                            <div class="bg-yellow-100/50 px-4 py-2 rounded-lg text-center">
+                                <div class="text-sm font-semibold text-yellow-800">Robust</div>
+                                <div class="text-xs text-stone-600">Balanced homeostasis</div>
+                            </div>
+                            <span class="text-stone-600">→</span>
+                            <div class="bg-green-100/50 px-4 py-2 rounded-lg text-center">
+                                <div class="text-sm font-semibold text-green-800">Antifragile</div>
+                                <div class="text-xs text-stone-600">Growth from challenges</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-stone-600 leading-relaxed">
+                        This framework offers the tools to consciously engage in this process. By learning to manage your energy, balance your present, and compound your growth, you become the quiet architect of a life that is not brittle or forced, but flows with an ever-deepening sense of purpose, grace, and vitality.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24" id="author">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">About the Founder</h2>
+                <div class="bg-stone-50/50 p-8 rounded-lg mb-8">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-4">Amit Srivastava</h3>
+                    <p class="text-xl text-stone-600 leading-relaxed mb-6">
+                        An interdisciplinary thinker and systems architect whose work exists at the intersection of neuroscience, philosophy, and practical human performance. His unique ability to synthesize complex ideas from disparate fields into coherent, actionable frameworks has made him a sought-after guide for individuals and organizations seeking to navigate the challenges of the modern world with greater clarity and effectiveness.
+                    </p>
+                </div>
+
+                <h3 class="text-2xl font-semibold charcoal-text mb-4">The Story of the Model</h3>
+                <p class="text-stone-600 leading-relaxed mb-4">
+                    HomoDynamics was not designed in a laboratory; it was forged in the crucible of a personal and intellectual journey. The model emerged from Amit Srivastava's relentless quest to find a deeper, more integrated way of living—one that honors our ancient biological wiring while empowering us to thrive in our increasingly complex world.
+                </p>
+                <p class="text-stone-600 leading-relaxed mb-4">
+                    The framework grew from a synthesis of profound insights drawn from years of deep study and practice. It weaves together the rigorous findings of modern neuroscience research on how our brains predict and adapt; the counterintuitive lessons of behavioral economics on the hidden forces that shape our choices; the timeless wisdom of Zen Buddhism on the power of mindful presence; and the elegant logic of systems theory, which reveals how small, well-placed interventions can create cascading positive change.
+                </p>
+                <p class="text-stone-600 leading-relaxed">
+                    HomoDynamics was born from the recognition that these diverse fields were all pointing toward the same fundamental truths about how living systems flourish. It is an invitation to see your life not as a series of problems to be solved, but as a dynamic, interconnected system to be understood, tended, and skillfully guided.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24" id="contact">
+            <div class="text-center max-w-3xl mx-auto fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold charcoal-text mb-6">Contact</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-12">Reach out for inquiries, collaborations, or to share your journey.</p>
+
+                <form class="max-w-md mx-auto space-y-4">
+                    <input class="w-full p-3 border border-stone-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stone-400" placeholder="Name" type="text" required>
+                    <input class="w-full p-3 border border-stone-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stone-400" placeholder="Email" type="email" required>
+                    <textarea class="w-full p-3 border border-stone-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stone-400" placeholder="Message" rows="5" required></textarea>
+                    <button class="w-full bg-stone-800 text-white p-3 rounded-lg hover:bg-stone-900 transition-colors" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-stone-50/30 mt-24 border-t border-stone-200/50">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-stone-600">© 2025 HomoDynamics. A synthesis of ancient wisdom and modern science.</p>
+            <p class="text-sm text-stone-500 mt-2">Crafted with intention.</p>
+        </div>
+    </footer>
+</body>
+</html>

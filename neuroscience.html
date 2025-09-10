@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <meta name="description" content="Neuroscientific Foundations of HomoDynamics: Understanding the brain mechanisms behind consciousness and human potential."/>
+    <meta name="keywords" content="neuroscience, brain plasticity, neuroplasticity, HomoDynamics, consciousness, observer effect"/>
+    <title>HomoDynamics - Neuroscientific Foundations</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #FDFBF8;
+            color: #1a1a1a;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 600;
+        }
+        .washi-paper {
+            background-color: rgba(253, 251, 248, 0.9);
+        }
+        .charcoal-text {
+            color: #333;
+        }
+        .brush-stroke {
+            position: relative;
+            display: inline-block;
+        }
+        .brush-stroke::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            right: -10px;
+            bottom: -5px;
+            height: 10px;
+            background-color: rgba(193, 14, 38, 0.1);
+            z-index: -1;
+            filter: blur(2px);
+            transform: skewX(-15deg);
+        }
+        .concept-card {
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+        .concept-card:hover {
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .neural-path {
+            position: relative;
+        }
+        .neural-path::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(to bottom, #c10e26, #6b7280, #c10e26);
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="washi-paper max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <header class="flex justify-between items-center py-6 border-b border-gray-200/50">
+            <div class="flex items-center space-x-2">
+                <span class="material-symbols-outlined text-4xl text-stone-800">neurology</span>
+                <span class="text-2xl font-semibold charcoal-text">HomoDynamics</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8 text-lg">
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="index.html#about">About</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="three-domains.html">The Model</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="index.html#practice">In Practice</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="far-framework.html">FAR Framework</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="foundations.html">Foundations</a>
+                <a class="text-red-800 font-semibold hover:text-red-900 transition-colors" href="#">Neuroscience</a>
+                <a class="text-stone-700 hover:text-stone-900 transition-colors" href="tools.html">Tools</a>
+            </nav>
+            <a class="hidden md:inline-block border border-stone-400 text-stone-700 px-4 py-2 rounded-full hover:bg-stone-100/50 transition-colors text-lg" href="index.html#contact">Contact</a>
+        </header>
+
+        <section class="py-20 md:py-28 fade-in">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-6xl font-bold charcoal-text mb-6"><span class="brush-stroke">Neuroscientific Foundations</span></h1>
+                <p class="text-xl md:text-2xl text-stone-600 leading-relaxed">
+                    Understanding the brain mechanisms that underpin consciousness, neuroplasticity, and the Observer effect in HomoDynamics.
+                </p>
+            </div>
+        </section>
+
+        <section class="py-24">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold charcoal-text mb-6">The Predictive Brain</h2>
+                        <p class="text-xl text-stone-600 leading-relaxed mb-6">
+                            Modern neuroscience reveals that our brain is not a passive receiver of sensory data, but an active predictor of reality. This predictive processing is fundamental to understanding how consciousness shapes our experience.
+                        </p>
+                        <div class="bg-stone-50/50 p-6 rounded-lg">
+                            <h3 class="text-lg font-semibold charcoal-text mb-3">Key Insight:</h3>
+                            <p class="text-stone-600">The brain constantly generates predictions about the world and compares them with incoming sensory data, minimizing "prediction error" to create a coherent experience of reality.</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center">
+                        <svg class="w-80 h-80 text-stone-300" viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" fill="none" r="80" stroke="currentColor" stroke-dasharray="4, 4" stroke-width="1"></circle>
+                            <circle cx="100" cy="100" fill="none" r="60" stroke="currentColor" stroke-dasharray="4, 4" stroke-width="1"></circle>
+                            <circle cx="100" cy="100" fill="none" r="40" stroke="currentColor" stroke-dasharray="4, 4" stroke-width="1"></circle>
+                            <circle cx="100" cy="100" fill="none" r="20" stroke="currentColor" stroke-dasharray="4, 4" stroke-width="1"></circle>
+                            <path d="M100 20 L100 60 M100 140 L100 180 M20 100 L60 100 M140 100 L180 100" stroke="#c10e26" stroke-linecap="round" stroke-width="2"></path>
+                            <circle cx="100" cy="100" fill="#c10e26" r="6"></circle>
+                            <text fill="#333" font-family="Noto Serif JP" font-size="12" text-anchor="middle" x="100" y="10">予測</text>
+                            <text fill="#333" font-family="Cormorant Garamond" font-size="12" text-anchor="middle" x="100" y="190">Prediction</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-red-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-red-600">psychology</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Neuroplasticity</h3>
+                        <p class="text-stone-600 leading-relaxed">The brain's ability to reorganize itself by forming new neural connections throughout life. This plasticity is the biological foundation for learning, memory, and conscious change.</p>
+                    </div>
+
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-blue-600">visibility</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Observer Effect</h3>
+                        <p class="text-stone-600 leading-relaxed">The phenomenon where the act of observation changes the observed system. In neuroscience, this manifests as attention modulating neural activity and perception.</p>
+                    </div>
+
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-green-600">hub</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Default Mode Network</h3>
+                        <p class="text-stone-600 leading-relaxed">A network of brain regions active during introspection and mind-wandering. Training this network enhances metacognition and self-awareness.</p>
+                    </div>
+
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-purple-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-purple-600">sync</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Neural Oscillations</h3>
+                        <p class="text-stone-600 leading-relaxed">Rhythmic patterns of neural activity that coordinate brain function. Different frequency bands (alpha, theta, gamma) correspond to different states of consciousness.</p>
+                    </div>
+
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-orange-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-orange-600">memory</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Hippocampal Function</h3>
+                        <p class="text-stone-600 leading-relaxed">Critical for memory consolidation and spatial navigation. Meditation practices strengthen hippocampal function, enhancing learning and emotional regulation.</p>
+                    </div>
+
+                    <div class="concept-card bg-white p-6 rounded-lg shadow-sm">
+                        <div class="w-16 h-16 bg-teal-50 rounded-full flex items-center justify-center mb-4">
+                            <span class="material-symbols-outlined text-3xl text-teal-600">settings</span>
+                        </div>
+                        <h3 class="text-xl font-semibold charcoal-text mb-3">Prefrontal Cortex</h3>
+                        <p class="text-stone-600 leading-relaxed">The brain's executive center for decision-making, impulse control, and working memory. Strengthening this region enhances conscious choice and self-regulation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-stone-50/30">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold charcoal-text mb-8 text-center">The HomoDynamics Neural Model</h2>
+
+                <div class="bg-white p-8 rounded-lg shadow-sm mb-8">
+                    <h3 class="text-2xl font-semibold charcoal-text mb-6">Three States of Neural Integration</h3>
+
+                    <div class="neural-path space-y-12">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center text-white font-bold mr-6 z-10 relative">1</div>
+                            <div class="bg-red-50 p-6 rounded-lg flex-1">
+                                <h4 class="text-xl font-semibold text-red-800 mb-2">Entanglement State</h4>
+                                <p class="text-stone-600">Default neural patterns dominate. The observer is fused with observed mental states. High amygdala activity, low prefrontal engagement.</p>
+                                <div class="mt-3 text-sm text-stone-500">Neural signature: High beta waves, strong default mode network activity</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold mr-6 z-10 relative">2</div>
+                            <div class="bg-yellow-50 p-6 rounded-lg flex-1">
+                                <h4 class="text-xl font-semibold text-yellow-800 mb-2">Observation State</h4>
+                                <p class="text-stone-600">Developing metacognition. Observer begins to separate from mental content. Balanced activation between limbic and prefrontal regions.</p>
+                                <div class="mt-3 text-sm text-stone-500">Neural signature: Increasing alpha waves, strengthened salience network</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center text-white font-bold mr-6 z-10 relative">3</div>
+                            <div class="bg-green-50 p-6 rounded-lg flex-1">
+                                <h4 class="text-xl font-semibold text-green-800 mb-2">Co-creation State</h4>
+                                <p class="text-stone-600">Consciousness actively shapes neural activity. Integrated brain function with enhanced neuroplasticity and flow states.</p>
+                                <div class="mt-3 text-sm text-stone-500">Neural signature: Coherent gamma waves, optimized whole-brain connectivity</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">Neuroplasticity Mechanisms</h3>
+                        <ul class="space-y-3 text-stone-600">
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-red-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Long-term potentiation (LTP):</strong> Strengthening of neural connections through repeated activation</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-red-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Synaptic pruning:</strong> Elimination of unused neural pathways to optimize efficiency</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-red-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Myelination:</strong> Insulation of neural pathways for faster signal transmission</div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">Consciousness Research</h3>
+                        <ul class="space-y-3 text-stone-600">
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-blue-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Integrated Information Theory:</strong> Consciousness as integrated neural information</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-blue-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Global Workspace Theory:</strong> Consciousness as a global broadcasting system</div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="material-symbols-outlined text-blue-600 mr-3 mt-1">arrow_right</span>
+                                <div><strong>Predictive Processing:</strong> Brain as a prediction machine minimizing surprise</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold charcoal-text mb-6">Practical Applications</h2>
+                <p class="text-xl text-stone-600 leading-relaxed mb-8">
+                    How neuroscience informs HomoDynamics practices for conscious transformation.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-stone-50/50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">Attention Training</h3>
+                        <p class="text-stone-600 mb-4">Leveraging neuroplasticity to strengthen focused attention through mindfulness practices.</p>
+                        <div class="text-sm text-stone-500">
+                            <strong>Neural impact:</strong> Enhanced prefrontal cortex activation, improved cognitive control
+                        </div>
+                    </div>
+
+                    <div class="bg-stone-50/50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">Emotional Regulation</h3>
+                        <p class="text-stone-600 mb-4">Using metacognition to observe and modulate emotional responses.</p>
+                        <div class="text-sm text-stone-500">
+                            <strong>Neural impact:</strong> Strengthened amygdala-prefrontal connections, reduced limbic reactivity
+                        </div>
+                    </div>
+
+                    <div class="bg-stone-50/50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">Pattern Interruption</h3>
+                        <p class="text-stone-600 mb-4">Creating new neural pathways by consciously interrupting automatic responses.</p>
+                        <div class="text-sm text-stone-500">
+                            <strong>Neural impact:</strong> Synaptic plasticity, formation of alternative neural networks
+                        </div>
+                    </div>
+
+                    <div class="bg-stone-50/50 p-6 rounded-lg">
+                        <h3 class="text-xl font-semibold charcoal-text mb-4">State Rehearsal</h3>
+                        <p class="text-stone-600 mb-4">Mental practice of desired states to pre-wire neural pathways for success.</p>
+                        <div class="text-sm text-stone-500">
+                            <strong>Neural impact:</strong> Mirror neuron activation, motor cortex preparation
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-stone-50/30 mt-24 border-t border-stone-200/50">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-stone-600">© 2025 HomoDynamics. A synthesis of ancient wisdom and modern science.</p>
+            <p class="text-sm text-stone-500 mt-2">Crafted with intention.</p>
+        </div>
+    </footer>
+</body>
+</html>
